@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "XSLT Polyfill (Map-safe)",
-  "version": "1.0.32.1",
-  "description": "XSLT polyfill that keeps working on legacy web apps that overwrite built-ins like Map. Based on mfreed7/xslt_extension.",
+  "version": "1.0.32.3",
+  "description": "XSLT polyfill that keeps working on legacy web apps: survives pages that overwrite Map and keeps xsl:output method=\"xml\" results as XML like native XSLT. Based on mfreed7/xslt_extension.",
   "content_scripts": [
     {
       "matches": [
