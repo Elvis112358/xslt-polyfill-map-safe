@@ -6,11 +6,11 @@ Bazirano na [mfreed7/xslt_extension](https://github.com/mfreed7/xslt_extension) 
 
 ## Instalacija
 
-1. Preuzmi **[XSLT-Polyfill-Map-safe.zip](https://github.com/Elvis112358/xslt-polyfill-map-safe/releases/latest/download/XSLT-Polyfill-Map-safe.zip)** i raspakuj ga (desni klik → Extract All). Dobiješ folder `ext`.
+1. Preuzmi **[zip s ekstenzijom](https://github.com/Elvis112358/xslt-polyfill-map-safe/archive/refs/heads/main.zip)** i raspakuj ga (desni klik → Extract All). Dobiješ folder `xslt-polyfill-map-safe-main`.
 2. U Chromeu otvori `chrome://extensions` (u Edgeu `edge://extensions`).
 3. Uključi **Developer mode** (Chrome: gore desno, Edge: lijevi meni).
 4. Ako je instalirana stara ekstenzija **XSLT Polyfill**, isključi je ili ukloni.
-5. Klikni **Load unpacked** i izaberi folder `ext` (onaj u kojem je `manifest.json`).
+5. Klikni **Load unpacked** i izaberi folder `xslt-polyfill-map-safe-main` (onaj u kojem je `manifest.json`; ako je unutra još jedan isti folder, izaberi unutrašnji).
 6. Otvori aplikaciju i uradi **Ctrl+Shift+R**.
 
-Folder `ext` nemoj brisati ni premještati – Chrome učitava ekstenziju odatle.
+Taj folder nemoj brisati ni premještati – Chrome učitava ekstenziju odatle.
